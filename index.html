@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Engineering the Future — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="boot-overlay" class="boot-overlay">
+    <div class="boot-center">
+      <div class="arc-glow"></div>
+      <div class="boot-text">STARK OS v85 — Initializing JARVIS Core</div>
+      <div class="boot-loader" aria-hidden></div>
+    </div>
+  </div>
+
+  <header class="thin-lines"></header>
+
+  <div class="topbar">
+    <div class="top-left">
+      <div class="name">Nagendra M.P</div>
+      <div class="role">Software Engineer &amp; MLOps Specialist</div>
+    </div>
+    <div class="top-right">Base: Bengaluru, Karnataka
+      <a class="resume-btn" href="#" id="download-resume">Download Resume</a>
+    </div>
+  </div>
+
+  <main class="viewport">
+    <canvas id="particle-canvas" class="particle-canvas" aria-hidden></canvas>
+    <section class="hero">
+      <div class="profile-img-wrapper">
+        <img src="WhatsApp Image 2026-02-10 at 10.03.22 PM.jpeg" alt="Nagendra M.P Profile" class="profile-img">
+      </div>
+
+      <div class="arc-wrapper" id="arc">
+        <!-- Arc Reactor SVG -->
+        <svg viewBox="0 0 200 200" class="arc" aria-hidden>
+          <defs>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="3.5" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#glow)">
+            <circle cx="100" cy="100" r="36" class="reactor-core" />
+            <g class="reactor-blades">
+              <g class="blade" transform="translate(100,100)">
+                <path d="M-6 -36 L6 -36 L12 -12 L-12 -12 Z" class="blade-shape"/>
+              </g>
+              <g class="blade" transform="translate(100,100) rotate(45)">
+                <path d="M-6 -36 L6 -36 L12 -12 L-12 -12 Z" class="blade-shape"/>
+              </g>
+              <g class="blade" transform="translate(100,100) rotate(90)">
+                <path d="M-6 -36 L6 -36 L12 -12 L-12 -12 Z" class="blade-shape"/>
+              </g>
+              <g class="blade" transform="translate(100,100) rotate(135)">
+                <path d="M-6 -36 L6 -36 L12 -12 L-12 -12 Z" class="blade-shape"/>
+              </g>
+            </g>
+            <circle cx="100" cy="100" r="70" class="reactor-ring"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hud-lines" aria-hidden>
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <g stroke="rgba(0,229,255,0.06)" stroke-width="1" fill="none">
+            <path d="M10 60 H300"/>
+            <path d="M350 30 H1180"/>
+            <path d="M200 90 H800"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-text">
+        <h1 class="title" id="title">Engineering the Future.</h1>
+        <p class="subtitle">Objective: Developing high-performance software solutions and intelligent systems focused on scalability and automation.</p>
+        <p class="meta">Base of Operations: Bengaluru, Karnataka</p>
+      </div>
+    </section>
+
+    <!-- HUD datapanel removed per user request -->
+
+    <section class="modules glass" id="modules">
+      <h2 class="section-title">Systems Analysis</h2>
+      <div class="module-grid">
+        <div class="module-card">
+          <h3>Intelligence &amp; Logic (Programming)</h3>
+          <ul class="module-list">
+            <li><strong>Primary Engines:</strong> Python, C++, Java</li>
+            <li><strong>Neural Networks:</strong> Generative AI, Machine Learning</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <h3>Interface &amp; Infrastructure (Web &amp; Cloud)</h3>
+          <ul class="module-list">
+            <li><strong>Frontend Systems:</strong> React, HTML, CSS, JavaScript</li>
+            <li><strong>Global Uplink:</strong> AWS, Azure (Fundamentals)</li>
+            <li><strong>Data Vaults:</strong> MySQL, MongoDB, PostgreSQL</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <h3>Tactical Operations (Tools &amp; DevOps)</h3>
+          <ul class="module-list">
+            <li><strong>Containment:</strong> Docker</li>
+            <li><strong>Version Control:</strong> GitHub</li>
+            <li><strong>Mission Control:</strong> Agile Methodology, Jira</li>
+            <li><strong>Network Analysis:</strong> Wireshark, Cisco Packet Tracer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="archives glass" id="archives">
+      <h2 class="section-title">Project Archives — Mission Reports</h2>
+      <div class="report-grid">
+        <article class="report-card">
+          <div class="report-header">
+            <h3>Mission: RAG-Based Policy Assistant</h3>
+            <span class="tag">LangChain · ChromaDB · FastAPI · React</span>
+          </div>
+          <div class="report-body">
+            <p><strong>System:</strong> Developed an AI assistant using LangChain and ChromaDB to perform semantic searches.</p>
+            <p><strong>Tech Stack:</strong> FastAPI backend with a React user interface.</p>
+            <p><strong>Outcome:</strong> Enabled real-time, LLM-powered query answering from complex policy documents.</p>
+            <div class="report-actions">
+              <div class="schematic" data-title="RAG-Based Policy Assistant">[Technical Schematic — View Report]</div>
+              <a class="github-link" href="https://github.com/shivu400" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="report-card">
+          <div class="report-header">
+            <h3>Mission: Visa Approval Prediction (MLOps)</h3>
+            <span class="tag">FastAPI · Docker · CI/CD · Monitoring</span>
+          </div>
+          <div class="report-body">
+            <video class="report-video" controls>
+              <source src="Visa Enhancement Using MLops.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <p><strong>System:</strong> Engineered an end-to-end MLOps pipeline for automated visa predictions.</p>
+            <p><strong>Tech Stack:</strong> FastAPI, Docker, and CI/CD for continuous deployment and monitoring.</p>
+            <p><strong>Outcome:</strong> Built a scalable system featuring real-time model tracking and automated workflows.</p>
+            <div class="report-actions">
+              <div class="schematic" data-title="Visa Approval Prediction">[Technical Schematic — View Report]</div>
+              <a class="github-link" href="https://github.com/shivu400" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="report-card">
+          <div class="report-header">
+            <h3>Mission: Web e-Commerce Platform</h3>
+            <span class="tag">React · MySQL · E-Commerce</span>
+          </div>
+          <div class="report-body">
+            <p><strong>System:</strong> A full-featured online shopping platform with secure purchasing capabilities.</p>
+            <p><strong>Tech Stack:</strong> React and MySQL.</p>
+            <p><strong>Outcome:</strong> Integrated order tracking and analytics to drive user experience and business insights.</p>
+            <div class="report-actions">
+              <div class="schematic" data-title="Web e-Commerce Platform">[Technical Schematic — View Report]</div>
+              <a class="github-link" href="https://github.com/shivu400" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="history glass" id="history">
+      <h2 class="section-title">Mission History</h2>
+      <div class="history-grid">
+        <div class="history-card">
+          <h4>Education</h4>
+          <p>B.E. in Computer Science (2026) — K.S. Institute of Technology, Bangalore | CGPA: 7.76</p>
+          <p>Diploma in CS (2023) — Shri Siddhartha Polytechnic | CGPA: 8.8</p>
+        </div>
+        <div class="history-card">
+          <h4>Experience &amp; Events</h4>
+          <p>Hackathon Combat: Participated in multiple hackathons, solving real-world problems under time constraints.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="langs glass" id="languages">
+      <h2 class="section-title">Communication Protocols</h2>
+      <p><strong>Native:</strong> Kannada</p>
+      <p><strong>Professional:</strong> English</p>
+      <p><strong>Conversational:</strong> Telugu, Hindi, Tamil</p>
+    </section>
+
+    <section class="uplink glass" id="contact">
+      <h2 class="section-title">Uplink</h2>
+      <form id="uplink-form" class="terminal-form">
+        <label class="term-line">NAME
+          <input name="name" required /></label>
+        <label class="term-line">CALLSIGN
+          <input name="call" placeholder="e.g., Field Agent" /></label>
+        <label class="term-line">MESSAGE
+          <textarea name="message" rows="4" required></textarea></label>
+        <div class="term-actions">
+          <button type="submit" class="btn-cyan">Transmit</button>
+          <button type="reset" class="btn-red">Abort</button>
+        </div>
+        <pre id="uplink-log" class="uplink-log" aria-live="polite"></pre>
+        <div class="waveform" aria-hidden>
+          <div class="wave" id="wave1"></div>
+          <div class="wave" id="wave2"></div>
+          <div class="wave" id="wave3"></div>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="socials-footer">
+    <div class="footer-content">
+      <a class="social-btn" href="https://github.com/shivu400" target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a>
+      <a class="social-btn" href="https://www.linkedin.com/in/nagendra-m-p-93321024a" target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a>
+    </div>
+  </footer>
+
+  <div id="schematic-modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modal-title">Schematic</h3>
+      <div id="modal-content" class="modal-content">Loading schematic...</div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
